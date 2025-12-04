@@ -1,0 +1,271 @@
+/* SpicePatrao custom styles overriding Tailwind where needed */
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, #18181b 0, #020617 48%, #0c0a09 100%);
+  color: #e5e7eb;
+}
+
+.spice-logo {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 20% 20%, #f97316, #7c2d12);
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.5);
+  overflow: hidden;
+}
+
+.spice-logo-circle {
+  position: absolute;
+  inset: 18% 16% 16% 18%;
+  border-radius: 999px;
+  background: conic-gradient(
+    from 220deg,
+    #7c2d12,
+    #facc15,
+    #e11d48,
+    #22c55e,
+    #7c2d12
+  );
+  opacity: 0.9;
+}
+
+.spice-logo-leaf {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border-radius: 100px 0 100px 0;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  top: -4px;
+  right: -4px;
+  box-shadow: 0 4px 8px rgba(22, 163, 74, 0.6);
+}
+
+.filter-chip {
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  padding: 0.3rem 0.75rem;
+  font-size: 0.7rem;
+  font-weight: 500;
+  background: rgba(15, 23, 42, 0.95);
+  color: #e5e7eb;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.filter-chip:hover {
+  border-color: rgba(250, 204, 21, 0.9);
+  background: #1c1917;
+  color: #fbbf24;
+}
+
+.filter-chip.active {
+  border-color: #facc15;
+  background: linear-gradient(135deg, #f97316, #ea580c);
+  color: #0f172a;
+  box-shadow: 0 10px 25px rgba(250, 204, 21, 0.5);
+}
+
+.product-card {
+  position: relative;
+  border-radius: 1rem;
+  background: radial-gradient(circle at top, #0f172a 0, #020617 60%);
+  border: 1px solid rgba(55, 65, 81, 0.9);
+  box-shadow: 0 18px 35px rgba(15, 23, 42, 0.8);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.18s ease, box-shadow 0.18s ease,
+    border-color 0.18s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 26px 50px rgba(0, 0, 0, 0.95);
+  border-color: rgba(245, 158, 11, 0.95);
+}
+
+.product-image-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.product-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  transform: scale(1.02);
+  transition: transform 0.25s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.07);
+}
+
+.product-image-placeholder {
+  width: 100%;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+  color: #94a3b8;
+  font-size: 0.7rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.badge-pill {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.6rem;
+  font-weight: 600;
+  color: #fefce8;
+  background: rgba(22, 163, 74, 0.96);
+  backdrop-filter: blur(6px);
+}
+
+.badge-hot {
+  background: rgba(220, 38, 38, 0.96);
+}
+
+.badge-soft {
+  background: rgba(14, 116, 144, 0.96);
+}
+
+.wishlist-btn {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.8);
+  background: rgba(15, 23, 42, 0.8);
+  color: #e2e8f0;
+  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: all 0.15s ease;
+}
+
+.wishlist-btn:hover {
+  border-color: rgba(248, 113, 113, 0.9);
+  background: rgba(248, 250, 252, 0.9);
+  color: #e11d48;
+}
+
+.wishlist-btn.active {
+  border-color: #fb7185;
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.pill-weight {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  font-size: 0.6rem;
+  font-weight: 500;
+  background: rgba(30, 64, 175, 0.25);
+  color: #bfdbfe;
+}
+
+.pill-price-100 {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.15rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  font-size: 0.6rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #f97316, #facc15);
+  color: #0f172a;
+}
+
+.pill-price-100 span:first-child {
+  font-size: 0.65rem;
+}
+
+.cart-qty-btn {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.8);
+  background: #020617;
+  color: #e5e7eb;
+  font-size: 0.7rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.12s ease;
+}
+
+.cart-qty-btn:hover {
+  border-color: #facc15;
+  background: #111827;
+  color: #facc15;
+}
+
+.drawer-open {
+  transform: translateX(0) !important;
+}
+
+.modal-open {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+.carousel-next-btn {
+  position: absolute;
+  right: 0.6rem;
+  bottom: 0.55rem;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.8);
+  background: rgba(15, 23, 42, 0.9);
+  color: #e5e7eb;
+  font-size: 0.6rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  backdrop-filter: blur(8px);
+  transition: all 0.15s ease;
+}
+
+.carousel-next-btn:hover {
+  border-color: #f97316;
+  background: rgba(15, 23, 42, 0.98);
+  color: #fed7aa;
+}
+
+.carousel-indicator {
+  position: absolute;
+  left: 0.6rem;
+  bottom: 0.6rem;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.6rem;
+  font-weight: 500;
+  background: rgba(15, 23, 42, 0.85);
+  color: #e5e7eb;
+  backdrop-filter: blur(8px);
+}
+
+

@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpicePatrao – Premium Indian Spices Online</title>
+    <meta
+      name="description"
+      content="SpicePatrao – buy premium Indian spices online. Handpicked masalas delivered across India with transparent pricing per kg and per 100g."
+    />
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="text-slate-50">
+    <div id="app" class="min-h-screen flex flex-col">
+      <!-- Header -->
+      <header
+        class="border-b border-zinc-800 bg-zinc-950/80 backdrop-blur sticky top-0 z-20"
+      >
+        <div
+          class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-4"
+        >
+          <!-- Logo / Brand -->
+          <a href="#top-brand-banner" class="flex items-center gap-3 group">
+            <div class="spice-logo">
+              <span class="spice-logo-circle"></span>
+              <span class="spice-logo-leaf"></span>
+            </div>
+            <div class="flex flex-col leading-tight">
+              <span
+                class="text-xl font-semibold tracking-tight text-amber-300 uppercase group-hover:text-amber-200 transition-colors"
+              >
+                SpicePatrao
+              </span>
+              <span class="text-xs text-slate-400">
+                Handpicked Indian Masalas
+              </span>
+            </div>
+          </a>
+
+          <!-- Search + Actions -->
+          <div class="flex items-center gap-3 sm:gap-4">
+            <div class="hidden sm:flex items-center relative">
+              <input
+                id="searchInput"
+                type="text"
+                placeholder="Search spices (English / Hindi)..."
+                class="w-48 md:w-64 rounded-full border border-zinc-700 bg-zinc-900/70 px-3 py-1.5 text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-amber-500/70 focus:border-amber-500/70 transition"
+              />
+            </div>
+            <button
+              id="wishlistToggle"
+              class="relative inline-flex items-center justify-center rounded-full border border-zinc-700 bg-zinc-900 px-3 py-1.5 text-xs sm:text-sm font-medium text-slate-100 shadow-sm hover:border-rose-300 hover:text-rose-300 hover:shadow transition"
+            >
+              ❤
+              <span class="hidden sm:inline ml-1">Wishlist</span>
+              <span
+                id="wishlistCount"
+                class="ml-1 inline-flex items-center justify-center rounded-full bg-rose-500 text-white text-[10px] font-semibold px-1.5 py-0.5"
+                >0</span
+              >
+            </button>
+            <button
+              id="cartToggle"
+              class="relative inline-flex items-center justify-center rounded-full border border-amber-500/80 bg-amber-500 px-3 py-1.5 text-xs sm:text-sm font-medium text-slate-950 shadow-sm hover:bg-amber-400 hover:border-amber-300 transition"
+            >
+              🛒
+              <span class="hidden sm:inline ml-1">Cart</span>
+              <span
+                id="cartCount"
+                class="ml-1 inline-flex items-center justify-center rounded-full bg-slate-950 text-amber-300 text-[10px] font-semibold px-1.5 py-0.5"
+                >0</span
+              >
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1">
+        <!-- Brand banner -->
+        <section
+          id="top-brand-banner"
+          class="border-b border-amber-500/20 bg-gradient-to-r from-amber-900/40 via-amber-600/10 to-rose-900/40"
+        >
+          <div
+            class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col items-center gap-2 text-center"
+          >
+            <p
+              class="inline-flex items-center gap-2 rounded-full border border-amber-500/40 bg-amber-500/10 px-3 py-1 text-[11px] uppercase tracking-[0.18em] text-amber-200"
+            >
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              Authentic Indian Spice House
+            </p>
+            <h1
+              class="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-amber-100"
+            >
+              SpicePatrao
+            </h1>
+            <p class="text-xs sm:text-sm text-amber-100/80 max-w-xl">
+              Curated collection of everyday and regional Indian masalas. Crafted with care,
+              packed fresh, and shipped across India.
+            </p>
+          </div>
+        </section>
+        <!-- Hero -->
+        <section class="bg-gradient-to-br from-zinc-950 via-zinc-900 to-stone-950">
+          <div
+            class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 grid md:grid-cols-[1.3fr,1fr] gap-8 items-center"
+          >
+            <div class="space-y-4 sm:space-y-6">
+              <p
+                class="inline-flex items-center rounded-full bg-amber-500/10 text-amber-200 px-3 py-1 text-xs font-medium border border-amber-500/30"
+              >
+                Fresh • Authentic • Handpicked
+              </p>
+              <h1
+                class="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-amber-50"
+              >
+                Spice up your kitchen with
+                <span class="text-amber-300">SpicePatrao</span>
+              </h1>
+              <p class="text-sm sm:text-base text-slate-300 max-w-xl">
+                Discover 20+ essential Indian spices sourced from trusted farms.
+                Transparent pricing per kg and per 100g, delivered across India.
+              </p>
+              <div class="flex flex-wrap gap-3 pt-2">
+                <a
+                  href="#products"
+                  class="inline-flex items-center justify-center rounded-full bg-amber-400 px-4 py-2 text-sm font-medium text-slate-950 shadow-sm hover:bg-amber-300 transition"
+                >
+                  Browse Spices
+                </a>
+                <button
+                  id="exploreBestsellers"
+                  class="inline-flex items-center justify-center rounded-full border border-amber-500/40 bg-zinc-900 px-4 py-2 text-sm font-medium text-amber-100 hover:bg-zinc-800 transition"
+                >
+                  View Bestsellers
+                </button>
+              </div>
+              <div class="flex flex-wrap items-center gap-4 pt-2 text-xs text-slate-400">
+                <div class="flex items-center gap-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                  Farm-sourced ingredients
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                  Clean & additive-free blends
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-sky-500"></span>
+                  Pan-India delivery
+                </div>
+              </div>
+            </div>
+
+            <!-- Hero Visual -->
+            <div
+              class="relative w-full h-56 sm:h-72 md:h-80 rounded-3xl overflow-hidden bg-gradient-to-br from-amber-900 via-zinc-900 to-rose-900 shadow-2xl border border-amber-500/40"
+            >
+              <div
+                class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(250,204,21,0.5)_0,_transparent_55%),radial-gradient(circle_at_bottom,_rgba(248,113,113,0.5)_0,_transparent_55%)] opacity-90"
+              ></div>
+              <div
+                class="relative z-10 h-full w-full flex items-center justify-center"
+              >
+                <div
+                  class="grid grid-cols-3 gap-2 w-full px-4 sm:px-6 py-4 sm:py-6"
+                >
+                  <div
+                    class="rounded-2xl bg-zinc-900/40 border border-amber-200/30 backdrop-blur p-3 flex flex-col justify-between text-amber-50"
+                  >
+                    <div>
+                      <p class="text-xs uppercase tracking-wide text-amber-200">
+                        Bestseller
+                      </p>
+                      <p class="text-sm font-semibold mt-1">Turmeric • हल्दी</p>
+                    </div>
+                    <p class="text-xs mt-2 text-amber-100">
+                      Golden color, high curcumin Lakadong variety.
+                    </p>
+                  </div>
+                  <div
+                    class="rounded-2xl bg-zinc-900/40 border border-amber-200/30 backdrop-blur p-3 flex flex-col justify-between text-amber-50"
+                  >
+                    <div>
+                      <p class="text-xs uppercase tracking-wide text-amber-200">
+                        Everyday
+                      </p>
+                      <p class="text-sm font-semibold mt-1">
+                        Garam Masala • गरम मसाला
+                      </p>
+                    </div>
+                    <p class="text-xs mt-2 text-amber-100">
+                      Balanced North Indian blend for home cooking.
+                    </p>
+                  </div>
+                  <div
+                    class="rounded-2xl bg-zinc-900/40 border border-amber-200/30 backdrop-blur p-3 flex flex-col justify-between text-amber-50"
+                  >
+                    <div>
+                      <p class="text-xs uppercase tracking-wide text-amber-200">
+                        Premium
+                      </p>
+                      <p class="text-sm font-semibold mt-1">
+                        Kashmiri Chilli • कश्मीरी मिर्च
+                      </p>
+                    </div>
+                    <p class="text-xs mt-2 text-amber-100">
+                      Vibrant red color with mild heat & rich aroma.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Products -->
+        <section id="products" class="py-8 sm:py-12">
+          <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+              class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-6"
+            >
+              <div>
+                <h2
+                  class="text-xl sm:text-2xl font-semibold tracking-tight text-amber-100"
+                >
+                  Shop Spices
+                </h2>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                  Prices shown per kg • Auto-calculated price for 100g packs.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 text-xs">
+                <button
+                  class="filter-chip active"
+                  data-filter="all"
+                >
+                  All
+                </button>
+                <button class="filter-chip" data-filter="whole">
+                  Whole Spices
+                </button>
+                <button class="filter-chip" data-filter="powder">
+                  Powdered
+                </button>
+                <button class="filter-chip" data-filter="blend">
+                  Blends
+                </button>
+              </div>
+            </div>
+
+            <div
+              id="productsGrid"
+              class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6"
+            >
+              <!-- Product cards injected by JS -->
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Cart Drawer -->
+      <aside
+        id="cartDrawer"
+        class="fixed inset-y-0 right-0 w-full max-w-md bg-white shadow-2xl border-l border-slate-200 transform translate-x-full transition-transform duration-300 z-30 flex flex-col"
+        aria-hidden="true"
+      >
+        <div
+          class="px-4 sm:px-6 py-4 flex items-center justify-between border-b border-slate-200"
+        >
+          <h3 class="text-lg font-semibold text-slate-900">Your Cart</h3>
+          <button
+            id="closeCart"
+            class="text-slate-400 hover:text-slate-600 text-xl leading-none"
+          >
+            ×
+          </button>
+        </div>
+        <div
+          id="cartItems"
+          class="flex-1 overflow-y-auto px-4 sm:px-6 py-4 space-y-3 text-sm"
+        >
+          <!-- Cart items injected by JS -->
+        </div>
+        <div
+          class="border-t border-slate-200 px-4 sm:px-6 py-4 space-y-3 bg-slate-50"
+        >
+          <div class="flex items-center justify-between text-sm">
+            <span class="text-slate-600">Subtotal</span>
+            <span id="cartSubtotal" class="font-semibold text-slate-900"
+              >₹0</span
+            >
+          </div>
+          <p class="text-[11px] text-slate-500">
+            *Taxes and delivery charges calculated during checkout. COD
+            available across major Indian cities.
+          </p>
+          <button
+            id="checkoutButton"
+            class="w-full inline-flex items-center justify-center rounded-full bg-emerald-600 px-4 py-2.5 text-sm font-medium text-white shadow-sm hover:bg-emerald-700 disabled:opacity-60 disabled:cursor-not-allowed transition"
+          >
+            Place Order
+          </button>
+        </div>
+      </aside>
+
+      <!-- Wishlist Drawer -->
+      <aside
+        id="wishlistDrawer"
+        class="fixed inset-y-0 right-0 w-full max-w-md bg-white shadow-2xl border-l border-slate-200 transform translate-x-full transition-transform duration-300 z-30 flex flex-col"
+        aria-hidden="true"
+      >
+        <div
+          class="px-4 sm:px-6 py-4 flex items-center justify-between border-b border-slate-200"
+        >
+          <h3 class="text-lg font-semibold text-slate-900">Your Wishlist</h3>
+          <button
+            id="closeWishlist"
+            class="text-slate-400 hover:text-slate-600 text-xl leading-none"
+          >
+            ×
+          </button>
+        </div>
+        <div
+          id="wishlistItems"
+          class="flex-1 overflow-y-auto px-4 sm:px-6 py-4 space-y-3 text-sm"
+        >
+          <!-- Wishlist items injected by JS -->
+        </div>
+        <div class="border-t border-slate-200 px-4 sm:px-6 py-4 bg-slate-50">
+          <p class="text-[11px] text-slate-500">
+            Save your favourite spices here and move them to cart whenever
+            you're ready to order.
+          </p>
+        </div>
+      </aside>
+
+      <!-- Order Summary Modal -->
+      <div
+        id="orderModal"
+        class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center z-40 opacity-0 pointer-events-none transition-opacity"
+      >
+        <div
+          class="bg-white rounded-2xl shadow-xl max-w-md w-full mx-4 p-5 sm:p-6 space-y-4 text-sm"
+        >
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <h3 class="text-lg font-semibold text-slate-900">
+                Order Preview
+              </h3>
+              <p class="text-xs text-slate-500 mt-1">
+                This is a demo checkout experience – no real payment is made.
+              </p>
+            </div>
+            <button
+              id="closeOrderModal"
+              class="text-slate-400 hover:text-slate-600 text-xl leading-none"
+            >
+              ×
+            </button>
+          </div>
+          <div
+            id="orderSummary"
+            class="border border-slate-100 rounded-xl p-3 max-h-48 overflow-y-auto space-y-2"
+          ></div>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="space-y-1">
+              <label
+                for="orderName"
+                class="block text-[11px] font-medium text-slate-600"
+                >Full Name</label
+              >
+              <input
+                id="orderName"
+                type="text"
+                class="w-full rounded-lg border border-slate-200 px-2.5 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-amber-500/70 focus:border-amber-500/70"
+                placeholder="e.g. Rohan Sharma"
+              />
+            </div>
+            <div class="space-y-1">
+              <label
+                for="orderPhone"
+                class="block text-[11px] font-medium text-slate-600"
+                >Mobile</label
+              >
+              <input
+                id="orderPhone"
+                type="tel"
+                class="w-full rounded-lg border border-slate-200 px-2.5 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-amber-500/70 focus:border-amber-500/70"
+                placeholder="10-digit number"
+              />
+            </div>
+          </div>
+          <div class="space-y-1">
+            <label
+              for="orderAddress"
+              class="block text-[11px] font-medium text-slate-600"
+              >Delivery Address</label
+            >
+            <textarea
+              id="orderAddress"
+              rows="2"
+              class="w-full rounded-lg border border-slate-200 px-2.5 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-amber-500/70 focus:border-amber-500/70"
+              placeholder="Flat / House no., Street, Area, City, Pincode"
+            ></textarea>
+          </div>
+          <div class="flex items-center justify-between pt-1">
+            <p class="text-xs text-slate-500">
+              *This is a sample project UI. Replace with your real checkout and
+              payment integration.
+            </p>
+            <button
+              id="confirmOrder"
+              class="inline-flex items-center justify-center rounded-full bg-emerald-600 px-4 py-1.5 text-xs font-medium text-white shadow-sm hover:bg-emerald-700 transition"
+            >
+              Confirm Order
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
+
